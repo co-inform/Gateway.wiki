@@ -33,7 +33,7 @@ This page documents the workflow for a user that requests the factcheck of a twe
         -   **optional** check whether we [already requested a fact-check for the url](https://co-inform.github.io/claim-cred-api/#/planned/getUserAccuracyReviews)
             
             ```restclient
-            GET http://host/cc/api/v1/user/accuracy-review?factCheckRequested=true&itemReviewed.url=https://twitter.com/realDonaldTrump/status/1181172459325800448
+            GET http://host/cc/api/v1/user/accuracy-review?factCheckRequested=*&itemReviewed.url=https://twitter.com/realDonaldTrump/status/1181172459325800448
             ```
             
             -   This will return a list of previously recorded reviews for the given tweet for which we have recorded that we have previously sent a request to SOMA. If non-empty, the GW may decide not to send the request again.
