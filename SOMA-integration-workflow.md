@@ -52,7 +52,7 @@ This page documents the workflow for a user that requests the factcheck of a twe
                 }
               ],
               "itemToReview": {
-                "type": "SocialMediaPost",
+                "type": "SocialMediaPosting",
                 "url": "https://twitter.com/realDonaldTrump/status/1181172459325800448"
               }
             }
@@ -86,14 +86,14 @@ This page documents the workflow for a user that requests the factcheck of a twe
         "reviewExplanation": "string" 
       },
       "itemReviewed": {
-        "type": "SocialMediaPost",
+        "type": "SocialMediaPosting",
         "url": "https://twitter.com/realDonaldTrump/status/1181172459325800448"
       },
       "dateCreated": "2020-05-08T10:16:29.130Z" 
     }
     ```
     
-    -   the CC will verify the review and store it in the DB
-    -   in the future the CC will
-        -   provide a GET version to allow for searching the stored reviews, and/or
-        -   provide a param for GET `user/accuracy-review` so it includes the stored fact-check review when retrieving a user review which requested the fact-check
+* the CC will verify the review and store it in the DB
+* in the future the CC will
+  * provide a GET version to allow for searching the stored reviews, and/or
+  * provide a param for GET `user/accuracy-review` so it includes the stored fact-check review when retrieving a user review which requested the fact-check
