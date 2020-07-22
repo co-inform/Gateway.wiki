@@ -3,6 +3,14 @@
 * Verify the email for the user, make sure this is a company email, at least not a personal email
 * Tell @andreas or @daffyDukk what email you used for creating the module user. We will change the newly created user to a Module user. Once we changed it and told you so you can obtain the JWT token.
 
+## Quick and easy
+1. Go to the [Swagger UI](https://co-inform.github.io/gateway-api/) and choose the /register endpoint
+2. Click "try it out"
+3. Fill out the email and chosen password of the Module user and the click execute
+4. In the Server response section you will now see a JSON response saying {"status": "User Created"}
+5. To verify the account you must click the link in a mail sent to the email.
+6. Let @andreas or @daffyDukk know and we'll make it a module account coupled to your module(s).
+
 # Obtaining the JWT token for your Module
 There are two ways of obtaining a JWT token for your module, one is quick and easy, the other a bit more involved but should be a better long-term solution.
 
